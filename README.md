@@ -72,14 +72,6 @@ z-index                           Controls stacking order
 cursor                            Changes the pointer appearance
 scroll-behavior                   Enables smooth scrolling
 
-8.Future Improvement
-
-Add JavaScript for interactive category filters and a shopping cart.
-Connect the order form to a backend to receive and store orders.
-Add user registration and login.
-Add payment integration and order tracking.
-Add more food items and restaurant details.
-
 9. Conclusion
     
 The Foodie project demonstrates how HTML5 and CSS3 can be used to create a clean, single-page food delivery website. It provides practice with semantic HTML elements, links, forms, Flexbox, CSS Grid, hover effects, and responsive design.
